@@ -1,0 +1,3 @@
+	<div class="text_content">
+					<p>The Al Hamza Dental Hospital Management System is dedicated to delivering top-quality dental care with efficiency and precision. It facilitates seamless appointment scheduling, patient record management, and billing, ensuring a smooth experience for both staff and patients. With secure storage of treatment histories and accessible communication tools, the system enhances care coordination. Al Hamza Dental Hospital prioritizes excellence in dental services, combining advanced technology with patient-centered care.</p>
+					</div>
